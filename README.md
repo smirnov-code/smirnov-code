@@ -53,3 +53,4 @@
 
 Telegram: @ivansmi
 Email: `ivansmi.go@yandex.ru`
+GitHub: [smirnov-code](https://github.com/smirnov-code)
